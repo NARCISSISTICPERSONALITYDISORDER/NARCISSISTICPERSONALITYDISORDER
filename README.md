@@ -25,13 +25,13 @@
 
 ㅤ
 
-$$ \color{#625422}{\text{𝐃𝐢ego𓏻 ⠀  𝓐𝓷dre𓏻 ⠀  or ⠀  𝕋hirsty}} $$
+$$ \color{#625422}{\text{𝐃𝐢ego𓏻 ⠀  𝓐𝓷dre𓏻 ⠀  or ⠀  𝕋hir𝒔𝒕𝒚}} $$
 <br>
 
 $$ \color{#7b6633}{\text{Qui̲e̲t̲/Awk ⠀  ██ ⠀  C+H ⠀  enc̳}} $$
 <br>
 
-$$ \color{#614928}{\text{𝄃𝄃𝄂 ⠀  𝙳𝙽𝙸 ⠀  Zero ⠀  Day ⠀  + ⠀  FAA ⠀  uf/id}} $$
+$$ \color{#614928}{\text{𝄃𝄃𝄂 ⠀  D̳𝙽𝙸 ⠀  𝗭𝗲𝗿𝗼 ⠀  Day ⠀  + ⠀  FAA ⠀  uf/id}} $$
 <br>
 
 <div align="center">

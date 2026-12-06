@@ -25,7 +25,7 @@
 
 ㅤ
 
-$$ \color{#625422}{\text{𝐃𝐢ego𓏻⠀ 𝓐𝓷dre𓏻⠀ or⠀ 𝕁ohn}} $$
+$$ \color{#625422}{\text{𝐃𝐢ego𓏻⠀ 𝓐𝓷dre𓏻⠀ or⠀ 𝕋hirsty}} $$
 <br>
 $$ \color{#7b6633}{\text{Qui̲e̲t̲/Awk⠀ ⠀ ██⠀ C+H⠀ enc̳}} $$
 <br>
